@@ -1,4 +1,6 @@
+#### [[Home]]
 #### [[Getting-Started]]
+#### [[Features]]
 #### [[Basic-Usage]]
 #### [[AutoDiagram-Integration]]
 #### [[EntityFramework-Integration]]
