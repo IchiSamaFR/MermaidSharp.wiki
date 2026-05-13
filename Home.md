@@ -13,7 +13,7 @@ MermaidSharp is a comprehensive .NET wrapper to create [Mermaid](https://mermaid
 | [Getting Started](./Getting-Started) | Prerequisites, installation, and build instructions |
 | [Features](./Features) | Overview of all supported diagram types and capabilities |
 | [Basic Usage](./Basic-Usage) | Simple examples for each diagram type |
-| [AutoDiagram](./AutoDiagram) | Auto-generate diagrams from .NET types using reflection |
+| [AutoDiagram Integration](./AutoDiagram-Integration) | Auto-generate diagrams from .NET types using reflection |
 | [EntityFramework Integration](./EntityFramework-Integration) | Auto-generate ERDs from a `DbContext` |
 | [Sample Projects](./Sample-Projects) | MVC and Blazor WebAssembly sample applications |
 | [Contributing](./Contributing) | Coding standards, testing, and contribution guidelines |
