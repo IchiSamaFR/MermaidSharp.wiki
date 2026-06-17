@@ -6,7 +6,7 @@ Thank you for your interest in contributing to MermaidSharp!
 
 ### General Principles
 
-- **Target Framework**: All projects target .NET 8.0 (sample apps target .NET 9).
+- **Target Framework**: Core libraries and tests target .NET Framework 4.8 and .NET 8.0 (sample apps target .NET 9).
 - **Language**: C# for all code.
 - **Readability**: Write clear, self-explanatory code with meaningful names.
 - **SOLID Principles**: Adhere to SOLID design principles.
@@ -42,7 +42,7 @@ Thank you for your interest in contributing to MermaidSharp!
 ## Running Tests
 
 ```bash
-dotnet test src/MermaidSharp.Tests/MermaidSharp.Tests.csproj -c Release
+dotnet test src/MermaidSharp.sln -c Release
 ```
 
 ## Submitting Changes

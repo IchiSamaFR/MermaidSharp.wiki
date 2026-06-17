@@ -32,7 +32,7 @@ dotnet build src/MermaidSharp.sln -c Release
 ## Running Tests
 
 ```bash
-dotnet test src/MermaidSharp.Tests/MermaidSharp.Tests.csproj -c Release
+dotnet test src/MermaidSharp.sln -c Release
 ```
 
 ## Solution Structure
@@ -41,7 +41,10 @@ dotnet test src/MermaidSharp.Tests/MermaidSharp.Tests.csproj -c Release
 MermaidSharp/
 ├── src/
 │   ├── MermaidSharp/                               # Core library (.NET Framework 4.8 / .NET 8)
-│   ├── MermaidSharp.Tests/                         # Unit tests (.NET 8)
+│   ├── MermaidSharp.Tests/                         # Unit tests (.NET Framework 4.8 / .NET 8)
+│   ├── MermaidSharp.AutoDiagram/                   # AutoDiagram extension (.NET Framework 4.8 / .NET 8)
+│   ├── MermaidSharp.AutoDiagram.Tests/             # AutoDiagram tests (.NET Framework 4.8 / .NET 8)
+│   ├── MermaidSharp.AutoDiagram.Tests.Models/      # AutoDiagram test models (.NET Framework 4.8 / .NET 8)
 │   ├── MermaidSharp.MVCWeb/                        # Sample MVC app (.NET 9)
 │   ├── MermaidSharp.BlazorApp/                     # Sample Blazor WebAssembly app (.NET 9)
 │   ├── MermaidSharp.EntityFrameworkCore/           # EF Core integration (.NET Framework 4.8 / .NET 8)

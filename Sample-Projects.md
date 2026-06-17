@@ -32,23 +32,25 @@ dotnet run
 
 ### Blazor WebAssembly Integration Pattern
 
-In a Blazor WebAssembly app, generate the diagram string with MermaidSharp and render it using `mermaid.js` via JavaScript interop:
+The sample app renders Mermaid content using the `Blazorade.Mermaid` component package.
 
 ```razor
-@inject IJSRuntime JS
+@using Blazorade.Mermaid.Components
 
-<pre class="mermaid">@diagramCode</pre>
+<MermaidDiagram Definition="@graph" />
 
 @code {
-    private string diagramCode = string.Empty;
+    private string graph = string.Empty;
 
-    protected override async Task OnAfterRenderAsync(bool firstRender)
+    protected override Task OnInitializedAsync()
     {
-        if (firstRender)
-        {
-            await JS.InvokeVoidAsync("mermaid.initialize", new { startOnLoad = true });
-            await JS.InvokeVoidAsync("mermaid.run");
-        }
+        var flowchart = new FlowchartDiagram();
+        flowchart.Nodes.Add(new FlowNode("a", "Start"));
+        flowchart.Nodes.Add(new FlowNode("b", "End"));
+        flowchart.Links.Add(new FlowLink("a", "b"));
+
+        graph = flowchart.CalculateDiagram();
+        return Task.CompletedTask;
     }
 }
 ```
