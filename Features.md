@@ -13,7 +13,7 @@
 
 - **Entities**: Define entities with columns including data types, keys (PK, FK, PK/FK), and comments
 - **Relationships**: Support for relationship cardinality (Zero or One, One or More, Zero or More, Only One)
-- **Column Types**: Support for all common data types and key constraints
+- **Column Types**: Support for all common data types and key constraints, including sized types such as `varchar(50)` or `decimal(10,2)`
 
 ## Class Diagrams
 
@@ -52,3 +52,12 @@
 - **Data Points**: Define data points for each series with X and Y values
 - **Configuration**: Customize axis scaling, grid lines, and visual theme
 - **Multiple Series**: Support for multiple series of different types in the same chart
+
+## Image Export (MermaidSharp.Rendering)
+
+- **Formats**: PNG and SVG, to a file, a stream, or in memory
+- **Native rendering**: No browser, Node.js or network access (MSAGL + SkiaSharp)
+- **Supported diagrams**: Entity relationship diagrams and class diagrams
+- **Customization**: Scale, padding, font and colors through `RenderOptions` / `RenderTheme`
+
+See [Rendering](./Rendering) for details.

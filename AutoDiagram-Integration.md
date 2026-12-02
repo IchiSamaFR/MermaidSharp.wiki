@@ -84,6 +84,8 @@ var diagram = new[]
 Console.WriteLine(diagram.CalculateDiagram());
 ```
 
+> **Note:** An assembly passed more than once is only written once.
+
 ---
 
 ### Class Diagram Options
@@ -201,7 +203,7 @@ var diagram = assemblies.ToMermaidFlowchartDiagram();
 Console.WriteLine(diagram.CalculateDiagram());
 ```
 
-By default, all nodes are wrapped inside a subgraph labelled `"Project"`.
+By default, all nodes are wrapped inside a subgraph labelled `"Project"`. An assembly passed more than once is only written once.
 
 ### Flowchart Diagram Options
 
@@ -231,4 +233,5 @@ Console.WriteLine(diagram.CalculateDiagram());
 
 - [Basic Usage](./Basic-Usage)
 - [EntityFramework Integration](./EntityFramework-Integration)
+- [Rendering](./Rendering) — export class diagrams to PNG / SVG
 - [Features](./Features)

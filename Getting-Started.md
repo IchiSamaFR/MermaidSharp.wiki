@@ -2,9 +2,9 @@
 
 ## Prerequisites
 
-- .NET Framework 4.8 (required for core library and tests)
-- .NET 8.0 SDK (required for core library and tests)
-- .NET 9.0 SDK (required for sample applications)
+- .NET Framework 4.8 (required for libraries and tests)
+- .NET 8.0 SDK (required for libraries and tests)
+- .NET 10.0 SDK (required for libraries, tests and sample applications)
 
 ## Installation via NuGet
 
@@ -16,6 +16,18 @@ For Entity Framework Core integration:
 
 ```bash
 dotnet add package MermaidSharp.EntityFrameworkCore
+```
+
+For AutoDiagram (reflection-based diagrams):
+
+```bash
+dotnet add package MermaidSharp.AutoDiagram
+```
+
+For PNG / SVG image export:
+
+```bash
+dotnet add package MermaidSharp.Rendering
 ```
 
 ## Build from Source
@@ -40,22 +52,31 @@ dotnet test src/MermaidSharp.sln -c Release
 ```
 MermaidSharp/
 ├── src/
-│   ├── MermaidSharp/                               # Core library (.NET Framework 4.8 / .NET 8)
-│   ├── MermaidSharp.Tests/                         # Unit tests (.NET Framework 4.8 / .NET 8)
-│   ├── MermaidSharp.AutoDiagram/                   # AutoDiagram extension (.NET Framework 4.8 / .NET 8)
-│   ├── MermaidSharp.AutoDiagram.Tests/             # AutoDiagram tests (.NET Framework 4.8 / .NET 8)
-│   ├── MermaidSharp.AutoDiagram.Tests.Models/      # AutoDiagram test models (.NET Framework 4.8 / .NET 8)
-│   ├── MermaidSharp.MVCWeb/                        # Sample MVC app (.NET 9)
-│   ├── MermaidSharp.BlazorApp/                     # Sample Blazor WebAssembly app (.NET 9)
-│   ├── MermaidSharp.EntityFrameworkCore/           # EF Core integration (.NET Framework 4.8 / .NET 8)
-│   ├── MermaidSharp.EntityFramework.Tests/         # EF tests (.NET Framework 4.8)
-│   ├── MermaidSharp.EntityFrameworkCore.Tests/     # EF Core tests (.NET 8)
+│   ├── MermaidSharp/                          # Core library
+│   ├── MermaidSharp.AutoDiagram/              # AutoDiagram extension
+│   ├── MermaidSharp.EntityFrameworkCore/      # EF6 / EF Core integration
+│   ├── MermaidSharp.Rendering/                # PNG / SVG export
+│   ├── Tests/
+│   │   ├── MermaidSharp.Tests/
+│   │   ├── MermaidSharp.AutoDiagram.Tests/
+│   │   ├── MermaidSharp.EntityFrameworkCore.Tests/   # EF6 (.NET Framework 4.8) and EF Core tests
+│   │   └── MermaidSharp.Rendering.Tests/
+│   ├── Samples/
+│   │   ├── MermaidSharp.Samples/              # Shared diagram catalog
+│   │   ├── MermaidSharp.MVCWeb/               # Sample MVC app
+│   │   └── MermaidSharp.BlazorApp/            # Sample Blazor WebAssembly app
+│   ├── Directory.Build.props
+│   ├── Directory.Packages.props               # Central NuGet package versions
 │   └── MermaidSharp.sln
+├── CHANGELOG.md
 └── README.md
 ```
+
+Libraries target .NET Framework 4.8, .NET 8.0 and .NET 10.0; samples target .NET 10.0.
 
 ## Next Steps
 
 - [Features](./Features) — Discover all supported diagram types.
 - [Basic Usage](./Basic-Usage) — See examples for each diagram type.
 - [EntityFramework Integration](./EntityFramework-Integration) — Generate ERDs automatically from your `DbContext`.
+- [Rendering](./Rendering) — Export diagrams to PNG / SVG images.

@@ -4,5 +4,6 @@
 #### [[Basic-Usage]]
 #### [[AutoDiagram-Integration]]
 #### [[EntityFramework-Integration]]
+#### [[Rendering]]
 #### [[Sample-Projects]]
 #### [[Contributing]]
